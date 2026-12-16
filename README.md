@@ -1,6 +1,6 @@
 # touchw
 
-A fast and lightweight `touch`-like utility for Windows written in Rust. Creates new empty files or updates the access and modification timestamp of existing files without PowerShell.
+A fast and lightweight `touch`-like utility for Windows written in Rust. Creates new empty files or updates the access and modification timestamp of existing files.
 
 # Build from Source
 
