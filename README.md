@@ -7,7 +7,7 @@ A fast and lightweight `touch`-like utility for Windows written in Rust. Creates
 Requires the [Rust toolchain](https://rust-lang.org).
 
 ```powershell
-git clone https://github.com/eifernandezr/touchw/touchw.git
+git clone https://github.com/eifernandezr/touchw.git
 cd touchw
 cargo build --release
 ```
